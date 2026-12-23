@@ -33,7 +33,7 @@ import matplotlib.pyplot as plt
 SEED = 42                 # Change across runs (e.g., 42, 123, 456) for mean +/- std
 RUN_PURE_GRU = False      # Set True for pure data-driven GRU ablation (lambda_phys=0)
 
-LOG_AGE_PATH = "~/Desktop/Research/Dataset/Cyclic/Pool_0/cell_log_age_30s_P017_1_S01_C08.csv"
+LOG_AGE_PATH = ""         #Enter path
 
 POOL_ID_TO_AMBIENT_DEGC = {0: 0.0, 1: 10.0, 2: 25.0, 3: 40.0}
 POOL_ID = 2
@@ -47,10 +47,10 @@ LEARNING_RATE = 5e-4        # Lower starting LR to prevent Epoch 1 overshooting
 PHYS_BURN_IN = 10           # Skip first 10 cold-start GRU steps in ODE residual
 
 POOL_FOLDERS = {
-    0: "C:/Users/abh02/Desktop/Research/Dataset/Cyclic/Pool_0",
-    1: "C:/Users/abh02/Desktop/Research/Dataset/Cyclic/Pool_1",
-    2: "C:/Users/abh02/Desktop/Research/Dataset/Cyclic/Pool_2",
-    3: "C:/Users/abh02/Desktop/Research/Dataset/Cyclic/Pool_3",
+    0: "",                  #Enter pool 0 path
+    1: "",                  #Enter pool 1 path
+    2: "",                  #Enter pool 2 path
+    3: "",                  #Enter pool 3 path
 }
 
 
