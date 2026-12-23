@@ -5,7 +5,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.x](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
 
-Commercial Battery Management Systems (BMS) only measure external casing temperature ($T_s$), which lags behind internal jelly-roll heating ($T_c$) during high-rate cycling. This repository implements a lightweight **40,354-parameter Physics-Informed Neural Network (Thermal PINN v4.1)** that infers unobserved internal core temperature $T_c(t)$ alongside surface temperature $T_s(t)$ in real time using **only basic runtime BMS telemetry**: current $I(t)$, terminal voltage $V(t)$, and ambient temperature $T_{\text{amb}}(t)$.
+Commercial Battery Management Systems (BMS) only measure external casing temperature ($T_s$), which lags behind internal jelly-roll heating ($T_c$) during high-rate cycling. This repository implements a lightweight **40,354-parameter Physics-Informed Neural Network** that infers unobserved internal core temperature $T_c(t)$ alongside surface temperature $T_s(t)$ in real time using **only basic runtime BMS telemetry**: current $I(t)$, terminal voltage $V(t)$, and ambient temperature $T_{\text{amb}}(t)$.
 
 Trained across **144 LG INR18650HG2 cells** ($0^\circ\text{C}$ to $40^\circ\text{C}$) with **zero core-temperature ground-truth labels**, the model embeds a two-node lumped thermal ODE directly into its offline training loss and is independently cross-validated against **3D Ansys Fluent CFD** ($\Delta T_{cs}$ RMSE = **$0.087^\circ\text{C}$**, $r = 0.855$).
 
