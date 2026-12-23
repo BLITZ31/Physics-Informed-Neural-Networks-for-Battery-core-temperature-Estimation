@@ -10,7 +10,7 @@ Commercial Battery Management Systems (BMS) only measure external casing tempera
 
 Trained across **144 LG INR18650HG2 cells** ($0^\circ\text{C}$ to $40^\circ\text{C}$) with **zero core-temperature ground-truth labels**, the model embeds a two-node lumped thermal ODE directly into its offline training loss and is independently cross-validated against **3D Ansys Fluent CFD** ($\Delta T_{cs}$ RMSE = **$0.087^\circ\text{C}$**, $r = 0.855$).
 
-![Unseen Holdout Trajectory](assets/validation_trajectory_heldout.png)
+![Unseen Holdout Trajectory](Assets/validation_trajectory_heldout.png)
 
 ---
 
