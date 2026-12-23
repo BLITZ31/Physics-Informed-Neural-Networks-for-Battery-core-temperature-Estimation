@@ -59,7 +59,7 @@ Evaluated via a strict leakage-free whole-cell split (**120 train / 16 unseen va
 | Baseline 2: $T_{\text{amb}} + \text{const}$ (Train-Set) | 3.081 | 2.396 | 5.899 | 9.670 |
 | Baseline 3: OLS $f(I, I^2)$ (Train-Set) | 2.862 | 2.406 | 5.310 | 9.275 |
 | Baseline 4: Pure 2-Node ODE Observer | 3.330 | 2.930 | 5.841 | 9.625 |
-| **Unified Thermal PINN (Ours)** | **0.963** | **0.811** | **1.747** | **4.637** |
+| **Unified Thermal PINN** | **0.963** | **0.811** | **1.747** | **4.637** |
 
 * **66.4% RMSE reduction** over the best statistical baseline (OLS) and **71.1% reduction** over the Pure 2-Node ODE observer.
 * **Ablation check:** Setting `RUN_PURE_GRU = True` ($\lambda_{\text{phys}} = 0$) leaves $\Delta T_{cs}$ frozen at $0.001^\circ\text{C}$, confirming physics supervision is indispensable for zero-label core estimation.
