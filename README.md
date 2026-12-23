@@ -114,6 +114,7 @@ If you use this dataset or build on this work, please cite the original authors:
 ```text
 Physics-Informed-Neural-Networks-for-Battery-core-temperature-Estimation/
 ├── README.md
+├── requirements.txt
 ├── .gitattributes
 ├── Battery Thermal PINN/
 │   ├── train_pinn.py                     # Full preprocessing, Crank-Nicolson PINN training & ablation pipeline
