@@ -81,6 +81,34 @@ Under 2C–4C fast charging, quadratic $I^2 R_{\text{int}} R_c$ scaling drives i
 
 ---
 
+## Dataset & Credits
+
+All training and evaluation data in this project are sourced from the open-access **KIT LG INR18650HG2 Battery Aging Dataset (v2 — Log Data)** published by researchers at the Karlsruhe Institute of Technology (KIT). Because the full cyclic aging corpus is too large to host directly on GitHub, only a 40 KB validation slice (`Data/p043_validation_slice.csv`) and compressed unseen holdout cells (`Data/Heldout test files.7z`) are included here for immediate testing.
+
+* **Official Dataset Archive (RADAR4KIT):** [https://doi.org/10.35097/kww7jv8ajuvchcah](https://doi.org/10.35097/kww7jv8ajuvchcah)
+* **Official Kaggle Mirror (Log Data v2):** [kaggle.com/datasets/matthiasluh/battery-aging-dataset-measurement-data-v2](https://www.kaggle.com/datasets/matthiasluh/battery-aging-dataset-measurement-data-v2/)
+* **Companion Paper (*Scientific Data*, 2024):** [https://doi.org/10.1038/s41597-024-03831-x](https://doi.org/10.1038/s41597-024-03831-x)
+
+### Citation
+If you use this dataset or build on this work, please cite the original authors:
+
+> Luh, M., & Blank, T. (2024). *Comprehensive battery aging dataset: capacity and impedance fade measurements of a lithium-ion NMC/C-SiO cell*. Scientific Data, 11, 1004. https://doi.org/10.1038/s41597-024-03831-x
+
+```bibtex
+@article{luh2024comprehensive,
+  title={Comprehensive battery aging dataset: capacity and impedance fade measurements of a lithium-ion NMC/C-SiO cell},
+  author={Luh, Matthias and Blank, Thomas},
+  journal={Scientific Data},
+  volume={11},
+  number={1},
+  pages={1004},
+  year={2024},
+  publisher={Nature Publishing Group},
+  doi={10.1038/s41597-024-03831-x}
+}
+```
+---
+
 ## Repository Structure
 
 ```text
