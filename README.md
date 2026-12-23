@@ -67,7 +67,7 @@ Evaluated via a strict leakage-free whole-cell split (**120 train / 16 unseen va
 
 ### 2. Independent 3D Ansys Fluent CFD Cross-Validation (Unseen Cell `P043`, $25^\circ\text{C}$, 1C Discharge)
 
-Full comparison data is included in `[Result/p043_pinn_vs_cfd.csv](Result/p043_pinn_vs_cfd.csv)`.
+Full comparison data is included in [Result/p043_pinn_vs_cfd.csv](Result/p043_pinn_vs_cfd.csv).
 
 | Metric | Value | Notes |
 | :--- | :---: | :--- |
