@@ -67,7 +67,7 @@ Evaluated via a strict leakage-free whole-cell split (**120 train / 16 unseen va
 
 ### 2. Independent 3D Ansys Fluent CFD Cross-Validation (Unseen Cell `P043`, $25^\circ\text{C}$, 1C Discharge)
 
-Full comparison data is included in [`results/p043_pinn_vs_cfd.csv`](results/p043_pinn_vs_cfd.csv).
+Full comparison data is included in `[Result/p043_pinn_vs_cfd.csv](Result/p043_pinn_vs_cfd.csv)`.
 
 | Metric | Value | Notes |
 | :--- | :---: | :--- |
@@ -85,17 +85,19 @@ Under 2C–4C fast charging, quadratic $I^2 R_{\text{int}} R_c$ scaling drives i
 ## Repository Structure
 
 ```text
-battery-thermal-pinn/
+Physics-Informed-Neural-Networks-for-Battery-core-temperature-Estimation/
 ├── README.md
-├── requirements.txt
-├── .gitignore
-├── train_pinn.py                  # Full preprocessing, Crank-Nicolson PINN training & ablation pipeline
-├── inference.py                   # Lightweight inference script using saved checkpoint
-├── checkpoints/
-│   └── thermal_pinn_seed42.pt     # Trained v4.1 checkpoint (Epoch 24, 40,354 params)
-├── data/
-│   └── p043_validation_slice.csv  # 40 KB unseen Pool 2 validation slice for instant testing
-├── results/
-│   └── p043_pinn_vs_cfd.csv       # PINN vs. 3D Ansys Fluent CFD trajectory comparison
-└── assets/
-    └── validation_trajectory_heldout.png
+├── .gitattributes
+├── Battery Thermal PINN/
+│   ├── train_pinn.py                     # Full preprocessing, Crank-Nicolson PINN training & ablation pipeline
+│   └── inference.py                      # Lightweight inference script using saved checkpoint
+├── checkpoint/
+│   └── thermal_pinn_seed42.zip           # Trained v4.1 PyTorch checkpoint (Epoch 24, 40,354 params)
+├── Data/
+│   ├── p043_validation_slice.csv         # 40 KB unseen Pool 2 validation slice for instant testing
+│   └── Heldout test files.7z             # Compressed unseen holdout test cells
+├── Result/
+│   └── p043_pinn_vs_cfd.csv              # PINN vs. 3D Ansys Fluent CFD trajectory comparison
+└── Assets/
+    ├── validation_trajectory_heldout.png # Unseen Pool 0 holdout trajectory comparison
+    └── thermal_pinn_seed42_curves.png    # 5-panel training & validation loss curves
